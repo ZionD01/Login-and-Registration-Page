@@ -1,0 +1,77 @@
+html,
+body {
+
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: sans-serif;
+
+}
+
+.registration-container {
+
+    width: 600px;
+}
+
+.registration {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+label {
+    font-size: 14px;
+}
+
+.name input, .email input, .phone input {
+
+    margin-top: 5px;
+    margin-bottom: 20px;
+    padding: 9px;
+
+    border-radius: 25px;
+    border: 2px solid grey;
+    
+}
+
+.name input {
+
+    width: 45%;
+}
+
+.phone input {
+    width: 94%;
+}
+
+.email input {
+    width: 94%;
+}
+
+.create-account {
+    margin-top: 15px;
+    padding: 9px;
+    border-radius: 25px;
+    border: 2px solid grey;
+    width: 50%;
+    font-weight: bold;
+    color: white;
+    background: black;
+    transition: 0.3s ease;
+}
+
+.create-account:hover {
+    
+    color: black;
+    background: orange;
+}
+
+.button {
+    text-align: center;
+    font-weight: bold;
+    
+}

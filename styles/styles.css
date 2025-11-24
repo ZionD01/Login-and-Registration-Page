@@ -1,24 +1,74 @@
-* {
+html,
+body {
+
     margin: 0;
     padding: 0;
+    height: 100%;
+    width: 400px;
     box-sizing: border-box;
-}
-
-body {
 
     display: flex;
     justify-content: center;
-    
-    
-    
+    align-items: center;
+
+    font-family: sans-serif;
 
 }
 
-#LoginCard {
+.login-card h1 {
 
-    width: 350px;
-    max-width: 400px;
-    height: 350px;
-    border: 2px solid black;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.login-card {
+    width: 400px;
+    border: 2px solid grey;
+    border-radius: 20px;
+    padding: 45px 25px 80px 25px;
+}
+
+.login {
+    text-align: center;
+}
+
+label {
+    font-size: 14px;
+}
+
+
+
+.email input, .password input {
+
+    margin-top: 5px;
+    margin-bottom: 15px;
+    padding: 9px;
+
+    border-radius: 25px;
+    border: 2px solid grey;
+    width: 90%;
+
     
+}
+
+
+.login-button {
+    margin-top: 20px;
+    padding: 9px;
+    border-radius: 25px;
+    border: 2px solid grey;
+    width: 55%;
+    font-weight: bold;
+    background: black;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.login-button:hover {
+    color: black;
+    background: orange;
+}
+
+.login-button-container {
+        text-align: center;
 }

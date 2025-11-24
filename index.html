@@ -3,52 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
+    <title>Login Page</title>
     <link rel="stylesheet" href="styles/styles.css">
 
 </head>
 
 <body>
 
-    <div id="LoginCard">
+   <div class="login-card">
 
-        <div id="logo">
-            <img src="" alt="logo"/>
-        </div>
-
-        <div>
+    <div class="login">
         <h1>Login</h1>
+    </div>
+
+    <form>
+
+        <label class="email">Email <br>
+            <input type="email" placeholder="Enter email address">
+        </label>
+
+        <br>
+
+        <label class="password">Password <br>
+            <input type="email" placeholder="Enter email address">
+        </label>
+
+        <div class="login-button-container">
+            <input class="login-button" type="submit" value="Login">
         </div>
 
-        <form>
 
-            <label>Email
-                <input type="email" name="email" placeholder="Enter Your Email">
-            </label>
-
-            <br>
-
-            <label>Password
-                <input type="password" name="password" placeholder="Enter Your Password">
-            </label>
-
-            <br>
-
-            <div>
-
-            <a href="#forgot-password" >Forgot Password?</a>
-
-            <a href="#registration">New User</a>
-            
-            </div>
-
-            <input type="submit" value="Login">
+    </form>
 
 
-        </form>
-
-
-    </div>
+   </div>
     
 </body>
 </html>
